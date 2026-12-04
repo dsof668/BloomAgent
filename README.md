@@ -10,6 +10,14 @@ BloomAgent is an LLM-driven multi-agent framework for computerized adaptive test
 
 ## Framework
 
+<p align="center">
+  <img src="assets/fig_framework.png" width="95%" alt="Overview of BloomAgent">
+</p>
+
+<p align="center">
+  <em>Overview of the BloomAgent framework.</em>
+</p>
+
 BloomAgent consists of three closely connected components:
 
 - **Cognitive Grid:** Represents learner states in the Knowledge × Bloom space by integrating concept-specific knowledge mastery and Bloom-level proficiency.
